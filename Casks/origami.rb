@@ -1,6 +1,6 @@
 cask "origami" do
-  version "0.8.2"
-  sha256 "67aa0833067d2d6a5a85726438dd052a153c379eacef5ff5f31fc2b4c805b37a"
+  version "0.9.0"
+  sha256 "cdf446e899c7920cf9c5a9a1670c196410d8a2e9ce389bbb83ef2872dbffe200"
 
   url "https://github.com/jamesbraid/origami/releases/download/v#{version}/origami-#{version}-macos-universal.zip"
   name "Origami"
