@@ -1,6 +1,6 @@
 cask "origami" do
-  version "0.9.0"
-  sha256 "cdf446e899c7920cf9c5a9a1670c196410d8a2e9ce389bbb83ef2872dbffe200"
+  version "0.11.1"
+  sha256 "0108212725b20c97b488edb0ab0283c7134eab96f4e5ccc33f7c52bae4d817a7"
 
   url "https://github.com/jamesbraid/origami/releases/download/v#{version}/origami-#{version}-macos-universal.zip"
   name "Origami"
@@ -12,7 +12,7 @@ cask "origami" do
     strategy :github_latest
   end
 
-  depends_on macos: :sonoma
+  depends_on macos: :sequoia
 
   app "Origami.app"
 
