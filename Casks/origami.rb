@@ -2,7 +2,7 @@ cask "origami" do
   version "0.11.1"
   sha256 "0108212725b20c97b488edb0ab0283c7134eab96f4e5ccc33f7c52bae4d817a7"
 
-  url "https://github.com/jamesbraid/origami/releases/download/v#{version}/origami-#{version}-macos-universal.zip"
+  url "https://github.com/irixfans/origami/releases/download/v#{version}/origami-#{version}-macos-universal.zip"
   name "Origami"
   desc "Emulator for SGI MIPS workstations and servers, built on QEMU"
   homepage "https://origami.irix.fans/"
