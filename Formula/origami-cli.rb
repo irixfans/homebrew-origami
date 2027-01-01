@@ -1,8 +1,8 @@
 class OrigamiCli < Formula
   desc "Command-line emulator for SGI MIPS workstations and servers, built on QEMU"
   homepage "https://origami.irix.fans/"
-  url "https://github.com/irixfans/origami/releases/download/v0.12.0/origami-cli-0.12.0-macos-universal.tar.gz"
-  sha256 "b12a8e8e1dd77ab9369646d18b518dc5ca731b546f6b37036985fe23a7df6b68"
+  url "https://github.com/irixfans/origami/releases/download/v0.13.0/origami-cli-0.13.0-macos-universal.tar.gz"
+  sha256 "dbfc83fcd54a045bfaeef0b801cecdf132e6b4b09ba4aec42060161ffc88b1b7"
   license all_of: ["BSD-3-Clause", "GPL-2.0-only"]
 
   livecheck do
